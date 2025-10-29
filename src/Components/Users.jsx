@@ -53,3 +53,15 @@ const Users = ({ usersPromise }) => {
 };
 
 export default Users;
+
+/**
+ * have to send request object to the server
+ * 1. mention method: post
+ * 2. mention header: about json data in the property of content-type: application/json
+ * 3. body: JSON.stringify(newUser)
+ *
+ * --------------
+ * on the server side use json as middleware
+ * app.use(express.json())
+ *
+ */
